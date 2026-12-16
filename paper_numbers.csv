@@ -1,0 +1,117 @@
+where,paper,file,line_contains,occurrence,skip
+Table 2 2017-2018,0.01 -0.12 0.14,sonuc_kesif.txt,Genel (doğrusal),1,0
+Table 2 2017-2018,0.60 -0.30 1.50,sonuc_kesif.txt,"Düşük bölge  (<0,4)",1,0
+Table 2 2017-2018,0.09 -0.17 0.35,sonuc_kesif.txt,"Orta bölge   (0,4-1,2)",1,0
+Table 2 2017-2018,-0.24 -0.39 -0.09,sonuc_kesif.txt,"Yüksek bölge (>1,2)",1,0
+Table 2 2017-2018,0.45 0.09 -0.22,sonuc_kesif.txt,Düşük / orta / yüksek,1,0
+Table 2 2003-2006,-0.19 -0.24 -0.14,sonuc_tekrar.txt,Genel (doğrusal),1,0
+Table 2 2003-2006,1.03 0.48 1.58,sonuc_tekrar.txt,"Düşük bölge  (<0,4)",1,0
+Table 2 2003-2006,-0.32 -0.44 -0.20,sonuc_tekrar.txt,"Orta bölge   (0,4-1,2)",1,0
+Table 2 2003-2006,-0.27 -0.38 -0.16,sonuc_tekrar.txt,"Yüksek bölge (>1,2)",1,0
+Table 2 2003-2006,0.95 -0.33 -0.27,sonuc_tekrar.txt,Düşük / orta / yüksek,1,0
+"Methods, participants 2017-2018",9254,sonuc_kesif.txt,toplam,1,0
+"Methods, participants 2017-2018",3844,sonuc_kesif.txt,düzeltmeler eksiksiz,1,0
+"Methods, participants 2003-2006",20470,sonuc_tekrar.txt,toplam,1,0
+"Methods, participants 2003-2006",7462,sonuc_tekrar.txt,düzeltmeler eksiksiz,1,0
+Table 1,48.5 46.7,sonuc_tablo1.txt,"Age, years, mean",1,0
+Table 1,50.9 50.6,sonuc_tablo1.txt,"Women, %",1,0
+Table 1,66.1 73.3,sonuc_tablo1.txt,"Non-Hispanic White, %",1,0
+Table 1,9.9 10.6,sonuc_tablo1.txt,"Non-Hispanic Black, %",1,0
+Table 1,14.2 11.1,sonuc_tablo1.txt,"Mexican American or other Hispanic, %",1,0
+Table 1,9.8 5.0,sonuc_tablo1.txt,"Other or multiracial, %",1,0
+Table 1,29.8 28.5,sonuc_tablo1.txt,"Body mass index, kg/m2, mean",1,0
+Table 1,95.5 95.1,sonuc_tablo1.txt,"eGFR, mL/min/1.73 m2, mean",1,0
+Table 1,6.0 5.6,sonuc_tablo1.txt,"eGFR < 60, %",1,0
+Table 1,23.2 29.1,sonuc_tablo1.txt,"Serum cotinine >= 10 ng/mL, %",1,0
+Table 1,58.3 54.4,sonuc_tablo1.txt,"Any dietary supplement in past 30 days, %",1,0
+Table 1,0.91 0.96,sonuc_tablo1.txt,"Serum vitamin C, mg/dL, median",1,0
+Table 1,0.53 0.59,sonuc_tablo1.txt,"Serum vitamin C, mg/dL, 25th percentile",1,0
+Table 1,1.20 1.24,sonuc_tablo1.txt,"Serum vitamin C, mg/dL, 75th percentile",1,0
+Table 1,6.5 6.9,sonuc_tablo1.txt,"(deficiency), %",1,0
+Table 1,18.6 15.9,sonuc_tablo1.txt,"Serum vitamin C < 0.4 mg/dL, %",1,0
+Table 1,24.4 28.1,sonuc_tablo1.txt,"Serum vitamin C > 1.2 mg/dL, %",1,0
+Table 1,5.41 5.40,sonuc_tablo1.txt,"Serum urate, mg/dL, mean",1,0
+Table 1,17.8 17.2,sonuc_tablo1.txt,"(>7.0 men, >6.0 women)",1,0
+"Results, pooled low slope; Table 3 diet, before",0.87 0.41 1.32,sonuc_h3.txt,Düşük bölge eğimi  M0,1,0
+"Table 3 diet, after",0.88,sonuc_h3.txt,Düşük bölge eğimi  M1,1,0
+"Results, fruit and juice sugar",12.5,sonuc_h3.txt,meyve+suyu şekeri (g/gün):,1,0
+"Results, supplement users, non-users' slope",0.11 -0.10 0.33,sonuc_h3.txt,kullanmayanlarda eğim,1,0
+"Results, supplement users' slope",-0.31 -0.42 -0.19,sonuc_h3.txt,kullananlarda eğim,1,0
+"Results, share of users, low region",26,sonuc_h3.txt,"< 0,4    takviye kullanan payı",1,0
+"Results, share of users, middle region",54,sonuc_h3.txt,"0,4-1,2  takviye kullanan payı",1,0
+"Results, share of users, high region",79,sonuc_h3.txt,"> 1,2    takviye kullanan payı",1,0
+"Table 3 glycaemia, shrinkage",-1,sonuc_h4.txt,küçülme,1,0
+"Table 3 glycaemia, shrinkage",-2,sonuc_h4.txt,küçülme,2,0
+"Table 3 oxidant load, non-smokers",1.18,sonuc_h5.txt,"düşük bölge eğimi, grup=0",1,0
+"Table 3 oxidant load, smokers",0.53,sonuc_h5.txt,"düşük bölge eğimi, grup=1",1,0
+"Results, low CRP",0.73,sonuc_h5.txt,"düşük bölge eğimi, grup=0",2,0
+"Table 3 oxidant load, CRP interaction",0.28,sonuc_h5.txt,ETKİLEŞİM düşük bölge,2,0
+"Table 3 oxidant load, bilirubin",-0.01,sonuc_h5.txt,    düşük bölge   ,1,0
+Artifact check K1a,1.04 0.53 1.55,sonuc_artefakt.txt,"K1a C vit < 0,1 çıkarıldı",1,0
+Artifact check K2a,1.26,sonuc_artefakt.txt,"K2a düşük kırılma 0,3",1,0
+Artifact check K2b,0.66,sonuc_artefakt.txt,"K2b düşük kırılma 0,5",1,0
+Artifact check K2c (0.14 lower),-0.14 -0.25 -0.03,sonuc_artefakt.txt,"ürik(0,4)",1,0
+Artifact check K3a,0.80,sonuc_artefakt.txt,(90 PSU),1,0
+Artifact check K3b,0.87,sonuc_artefakt.txt,(aynı örneklem temel),1,0
+Artifact check K4a,0.84,sonuc_artefakt.txt,K4a kreatinin + kol çevresi,1,0
+Artifact check K4b,0.79,sonuc_artefakt.txt,K4b eGFR > 120 çıkarıldı,1,0
+"Results, dose 2017-2018",-0.046 -0.092 -0.001,sonuc_h6.txt,doz iki katına çıkınca),1,0
+"Results, dose 2003-2006",-0.009 -0.028 0.011,sonuc_h6.txt,doz iki katına çıkınca),2,0
+"Results, users 2017-2018",1287,sonuc_h6.txt,takviyeden C vit > 0,1,0
+"Results, users 2003-2006",2939,sonuc_h6.txt,takviyeden C vit > 0,2,0
+"Methods, NHANES III laboratory file",29314,sonuc_nhanes3_gercek.txt,"lab file, all ages",1,0
+"Methods, NHANES III sample",12920,sonuc_nhanes3_gercek.txt,all covariates present,1,0
+"Table 4 primary, low",0.74 0.37 1.12,sonuc_nhanes3_gercek.txt,below 0.4 ,1,0
+"Results, NHANES III middle slope",-0.22 -0.35 -0.09,sonuc_nhanes3_gercek.txt,0.4 to 1.2 ,1,0
+"Table 4 primary, high",-0.01 -0.15 0.13,sonuc_nhanes3_gercek.txt,above 1.2 ,1,0
+"Results, low minus middle",0.97 0.51 1.42,sonuc_nhanes3_gercek.txt,low minus mid,1,0
+"Results, S2 contrast, rise",0.06 -0.06 0.18,sonuc_nhanes3_gercek.txt,f(0.7)-f(0.2),1,0
+"Results, S2 contrast, fall",-0.10 -0.19 -0.004,sonuc_nhanes3_gercek.txt,f(1.4)-f(0.7),1,0
+"Results, S2 peak",0.46,sonuc_nhanes3_gercek.txt,peak of fitted curve at,1,0
+"Table 4 S1, low",0.71 0.36 1.07,sonuc_nhanes3_gercek.txt,(n=12136): low,1,0
+"Table 4 S4, low",0.56 0.12 1.00,sonuc_nhanes3_gercek.txt,(n=8002): low,1,0
+"Table 4 S5, low",0.67 0.29 1.04,sonuc_nhanes3_gercek.txt,as splines: low,1,0
+"Table 4 S1, high",0.03 -0.13 0.18,sonuc_nhanes3_gercek.txt,                     high,1,0
+"Table 4 S4, high",0.14 -0.10 0.38,sonuc_nhanes3_gercek.txt,                     high,2,0
+"Table 4 S5, high",-0.03 -0.17 0.11,sonuc_nhanes3_gercek.txt,                     high,3,0
+"Results, band below 0.1",-0.24 -0.40 -0.09,sonuc_nhanes3_gercek.txt,n=  827,1,0
+"Results, band 0.1-0.2",-0.21 -0.35 -0.08,sonuc_nhanes3_gercek.txt,n= 1024,1,0
+"Results, S5 in 2017-2018",0.60 -0.33 1.54,sonuc_esnek_yas_bmi.txt,kesif  RCS 4 düğüm (5/35/65/95)         düşük,1,0
+"Results, S5 in 2003-2006",0.88 0.33 1.43,sonuc_esnek_yas_bmi.txt,tekrar RCS 4 düğüm (5/35/65/95)         düşük,1,0
+"Results, heterogeneity of the low slopes",0.60,three_samples.txt,", p =",1,0
+"Results, heterogeneity of the high slopes",0.01,three_samples.txt,", p =",3,0
+"Table 5, M0 combined",0.79 0.51 1.07,sonuc_saglik_gercek.txt,BİRLEŞİK,1,0
+"Table 5, M0 2003-2006",0.97,sonuc_saglik_gercek.txt,2003-2006 ,1,1
+"Table 5, M0 2017-2018",0.53,sonuc_saglik_gercek.txt,2017-2018 ,1,1
+"Table 5, M0 NHANES III",0.74,sonuc_saglik_gercek.txt,NHANES III ,1,1
+"Table 5, M1 combined",0.77 0.49 1.05,sonuc_saglik_gercek.txt,BİRLEŞİK,2,0
+"Table 5, M1 2003-2006",0.86,sonuc_saglik_gercek.txt,2003-2006 ,2,1
+"Table 5, M1 2017-2018",0.40,sonuc_saglik_gercek.txt,2017-2018 ,2,1
+"Table 5, M1 NHANES III",0.80,sonuc_saglik_gercek.txt,NHANES III ,2,1
+"Table 5, M2 combined",0.75 0.46 1.03,sonuc_saglik_gercek.txt,BİRLEŞİK,4,0
+"Table 5, M2 2003-2006",0.81,sonuc_saglik_gercek.txt,2003-2006 ,4,1
+"Table 5, M2 2017-2018",0.46,sonuc_saglik_gercek.txt,2017-2018 ,4,1
+"Table 5, M2 NHANES III",0.77,sonuc_saglik_gercek.txt,NHANES III ,4,1
+"Table 5, R combined",0.55 0.09 1.01,sonuc_saglik_gercek.txt,BİRLEŞİK,5,0
+"Table 5, R 2003-2006",0.42,sonuc_saglik_gercek.txt,2003-2006 ,5,1
+"Table 5, R 2017-2018",0.24,sonuc_saglik_gercek.txt,2017-2018 ,5,1
+"Table 5, R NHANES III",0.63,sonuc_saglik_gercek.txt,NHANES III ,5,1
+"Table 5, M1i combined",0.64 0.36 0.93,sonuc_saglik_gercek.txt,BİRLEŞİK,7,0
+"Table 5, M1i 2003-2006",0.76,sonuc_saglik_gercek.txt,2003-2006 ,7,1
+"Table 5, M1i 2017-2018",0.35,sonuc_saglik_gercek.txt,2017-2018 ,7,1
+"Table 5, M1i NHANES III",0.62,sonuc_saglik_gercek.txt,NHANES III ,7,1
+"Results, high slope before",-0.20,sonuc_saglik_gercek.txt,BİRLEŞİK,10,0
+"Results, high slope after",-0.21,sonuc_saglik_gercek.txt,BİRLEŞİK,11,0
+"Results, shrinkage",3,sonuc_saglik_gercek.txt,Küçülme: M1,1,0
+"Results, albumin alone",7,sonuc_saglik_gercek.txt,yalnız albümin %,1,0
+"Results, fair or poor health 2003-2006, below 0.2",25,sonuc_saglik_ornek.txt,"sağlığı orta/kötü %              <0,2",1,0
+"Results, fair or poor health 2003-2006, 0.4-1.2",17,sonuc_saglik_ornek.txt,"0,4-1,2  ",3,0
+"Results, albumin (paper gives the sign for lower albumin)",0.40 0.33 0.48,sonuc_saglik_katsayi.txt,"albümin, 1 g/dL",1,0
+"Results, CRP doubling",0.09 0.07 0.11,sonuc_saglik_katsayi.txt,CRP iki katı,1,0
+"Results, hospital stay",0.12 0.06 0.19,sonuc_saglik_katsayi.txt,hastane yatışı,1,0
+"Results, poor health",0.17 0.05 0.29,sonuc_saglik_katsayi.txt,sağlık kötü,1,0
+"Results, diabetes",-0.26 -0.35 -0.18,sonuc_saglik_katsayi.txt,diyabet,1,0
+"Results, NHANES III supplement users (share)",0.425,sonuc_nhanes3_ham.txt,takviye ,1,0
+"Results, NHANES III mean urate",5.35,sonuc_nhanes3_ham.txt,urat ,1,0
+"Results, NHANES III vitamin C below 0.4 (share)",0.258,sonuc_nhanes3_ham.txt,<.4 ,1,0
+"Results, NHANES III vitamin C above 1.2 (share)",0.14,sonuc_nhanes3_ham.txt,>1.2 ,1,0
