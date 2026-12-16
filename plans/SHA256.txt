@@ -1,0 +1,15 @@
+SHA-256 hashes of the plan files
+
+Recorded before the analysis was run:
+715713847067c0196a0b266e059dc83bc6771a09a9425238c6cfa64e2e8e9f5e  plans/original_tr/HIPOTEZ_H6_onkayit.md   (11 December 2026)
+7e78bfed29c2a51e9f653ded738534ef1b9bb275521b6965ea67152d7946d323  SAGLIK_plan.md   (14 December 2026)
+f6a22992e42c2b018eb8a488d6a8f0405a56b066138d76872d81133fa49cd1ce  onkayit_nhanes3/PREREGISTRATION.md   (public registration osf.io/r6q28, 14 December 2026)
+
+Computed when this package was made (15 December 2026). They show that the files do not change from now on.
+They are not evidence that the plans were written before the analyses:
+1521713a92147717889746d9b18fb46552cfc1851388de6a0ad93c5419ef69ad  plans/original_tr/HIPOTEZ_onkayit.md
+661751a34c167257b8b1925a233fc25cc1c68264446c1d31ab8b3be4248d8668  plans/original_tr/SONUC_kesif.md
+38a69ccd3585f2ae72ed149d858d244a8990fbddf79f031a7d259609997e2d72  plans/original_tr/HIPOTEZ_H3_onkayit.md
+58c5daed469e35b8b5d3c482e4ae4a6e3e2d3319325687fb352fff55a42ca74d  plans/original_tr/HIPOTEZ_H4_onkayit.md
+02d80b1d4d7067ca2f1a051c16d99094727047249b584c46b368ae9d955be3f7  plans/original_tr/HIPOTEZ_H5_onkayit.md
+8c7814ae07924d8f98b549e0a1d27186ffe0fa2675ca0c29a88f753d68be4069  plans/original_tr/ARTEFAKT_onkayit.md
