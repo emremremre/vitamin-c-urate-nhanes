@@ -1,0 +1,37 @@
+# NHANES III confirmatory analysis. Registration: https://osf.io/r6q28 (2026-12-14T19:05:00Z). First run: 2026-12-14T19:06:17Z
+# analiz_nhanes3.py SHA-256 5bc997db39edac63db23b0705d1fbf7426439e43e3ded3acefa1d170be881a36
+  lab file, all ages               29314
+  aged 20+                         17030
+  not pregnant                     16742
+  MEC exam weight > 0              16285
+  urate and vitamin C measured     14861
+  all covariates present           12920
+=== NHANES III 1988-1994, real data  n=12920  df=49  single-PSU strata=0
+Primary: piecewise slopes, change in urate (mg/dL) per 1 mg/dL vitamin C
+  below 0.4      +0.743  (95% CI +0.369 to +1.117, p=0.0002)
+  0.4 to 1.2     -0.224  (95% CI -0.354 to -0.094, p=0.0011)
+  above 1.2      -0.010  (95% CI -0.153 to +0.133, p=0.8916)
+  low minus mid  +0.967  (95% CI +0.514 to +1.420, p=0.0001)
+DECISION: PARTLY REPLICATED  (rising arm REPLICATED)
+S1 eGFR>=60 (n=12136): low +0.713  (95% CI +0.359 to +1.066, p=0.0002)
+                     high +0.026  (95% CI -0.128 to +0.180, p=0.7351)
+S2 RCS knots [0.08 0.38 0.69 0.95 1.44]; peak of fitted curve at 0.46 mg/dL
+   f(0.7)-f(0.2) +0.062  (95% CI -0.055 to +0.179, p=0.2920)
+   f(1.4)-f(0.7) -0.096  (95% CI -0.188 to -0.004, p=0.0403)
+S3 bands (difference from 0.4-0.6 mg/dL):
+      0-0.1  n=  827  -0.241 (-0.396 to -0.085)
+    0.1-0.2  n= 1024  -0.212 (-0.350 to -0.075)
+    0.2-0.3  n=  955  -0.163 (-0.287 to -0.039)
+    0.3-0.4  n=  858  -0.054 (-0.198 to +0.090)
+    0.4-0.6  n= 1760  +0.000 (+0.000 to +0.000)
+    0.6-0.8  n= 2178  -0.121 (-0.260 to +0.018)
+    0.8-1.0  n= 2213  -0.100 (-0.195 to -0.005)
+    1.0-1.2  n= 1501  -0.158 (-0.282 to -0.034)
+    1.2-1.4  n=  861  -0.189 (-0.315 to -0.062)
+    1.4-1.7  n=  431  -0.282 (-0.436 to -0.129)
+    1.7-2.0  n=  172  -0.110 (-0.320 to +0.099)
+    2.0-inf  n=  140  -0.154 (-0.419 to +0.111)
+S4 supplement non-users (n=8002): low +0.559  (95% CI +0.121 to +0.997, p=0.0134)
+                     high +0.139  (95% CI -0.103 to +0.381, p=0.2554)
+S5 age and BMI as splines: low +0.665  (95% CI +0.289 to +1.041, p=0.0008)
+                     high -0.028  (95% CI -0.169 to +0.113, p=0.6925)

@@ -1,0 +1,21 @@
+                                             2017-2018  2003-2006
+n                                              3844.00    7462.00
+Age, years, mean                                 48.53      46.70
+Women, %                                         50.90      50.61
+Non-Hispanic White, %                            66.13      73.31
+Non-Hispanic Black, %                             9.90      10.61
+Mexican American or other Hispanic, %            14.17      11.06
+Other or multiracial, %                           9.80       5.02
+Body mass index, kg/m2, mean                     29.84      28.45
+eGFR, mL/min/1.73 m2, mean                       95.47      95.10
+eGFR < 60, %                                      6.00       5.63
+Serum cotinine >= 10 ng/mL, %                    23.24      29.06
+Any dietary supplement in past 30 days, %        58.30      54.45
+Serum vitamin C, mg/dL, median                    0.91       0.96
+Serum vitamin C, mg/dL, 25th percentile           0.53       0.59
+Serum vitamin C, mg/dL, 75th percentile           1.20       1.24
+Serum vitamin C < 0.2 mg/dL (deficiency), %       6.54       6.87
+Serum vitamin C < 0.4 mg/dL, %                   18.64      15.94
+Serum vitamin C > 1.2 mg/dL, %                   24.45      28.11
+Serum urate, mg/dL, mean                          5.41       5.40
+Hyperuricemia, % (>7.0 men, >6.0 women)          17.83      17.15

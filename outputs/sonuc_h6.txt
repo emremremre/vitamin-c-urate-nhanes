@@ -1,0 +1,43 @@
+
+=== KEŞİF 2017-2018 ===
+  toplam                         9254
+  20+ yaş                        5569
+  gebe değil                     5514
+  muayene ağırlığı > 0           5210
+  ürik asit + C vit ölçülmüş     4825
+  düzeltmeler eksiksiz           3844
+  doz hesaplanmış                3740
+  takviyeden C vit > 0           1287
+P0: doz ~ serum C vit Spearman r = 0.314
+Serbestlik derecesi 15, tek PSU'lu tabaka 0
+P1: log2(doz) katsayısı (ürik asit, mg/dL, doz iki katına çıkınca)  -0.046  (%95 GA -0.092 / -0.001, p=0.0461)  -> TUTTU
+P2: doz basamakları n={'<=100': 785, '100-500': 338, '>500': 164}  (referans <=100 mg/gün)
+     100-500  -0.179  (%95 GA -0.406 / +0.048, p=0.1135)
+     >500     -0.144  (%95 GA -0.444 / +0.155, p=0.3206)
+     >500 eksi 100-500  +0.035  (%95 GA -0.297 / +0.367, p=0.8256)
+S1: + takviye sayısı + besinden C vit (n=1287)  -0.054  (%95 GA -0.101 / -0.006, p=0.0287)
+S2: eGFR >= 60 (n=1159)                     -0.047  (%95 GA -0.089 / -0.004, p=0.0337)
+S3: serum C vit kübik spline                -0.044  (%95 GA -0.089 / +0.001, p=0.0541)  (düğümler [0.41, 0.87, 1.1, 1.35, 1.96])
+
+=== TEKRAR 2003-2006 ===
+  toplam                         20470
+  20+ yaş                        10020
+  gebe değil                     9451
+  muayene ağırlığı > 0           8971
+  ürik asit + C vit ölçülmüş     8359
+  düzeltmeler eksiksiz           7462
+  doz hesaplanmış                7305
+  takviyeden C vit > 0           2939
+P0: doz ~ serum C vit Spearman r = 0.315
+Serbestlik derecesi 30, tek PSU'lu tabaka 0
+P1: log2(doz) katsayısı (ürik asit, mg/dL, doz iki katına çıkınca)  -0.009  (%95 GA -0.028 / +0.011, p=0.3572)  -> negatif, GA sıfırı içeriyor
+P2: doz basamakları n={'<=100': 1692, '100-500': 747, '>500': 500}  (referans <=100 mg/gün)
+     100-500  +0.001  (%95 GA -0.128 / +0.130, p=0.9901)
+     >500     -0.053  (%95 GA -0.177 / +0.070, p=0.3843)
+     >500 eksi 100-500  -0.054  (%95 GA -0.203 / +0.095, p=0.4639)
+S1: + takviye sayısı + besinden C vit (n=2939)  -0.001  (%95 GA -0.025 / +0.024, p=0.9472)
+S2: eGFR >= 60 (n=2638)                     -0.011  (%95 GA -0.031 / +0.009, p=0.2667)
+S3: serum C vit kübik spline                -0.009  (%95 GA -0.028 / +0.011, p=0.3677)  (düğümler [0.43, 0.93, 1.15, 1.39, 2.02])
+
+KARAR (ön kayıttaki ölçüte göre):
+  H6 KISMEN DESTEKLENDİ

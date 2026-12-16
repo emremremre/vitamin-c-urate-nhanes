@@ -1,0 +1,9 @@
+2003-2006 M0: n=7168 eğim +0.972 SH(JKn) 0.259  M1: n=7168 eğim +0.861 SH(JKn) 0.262  R: n=2713 eğim +0.423 SH(JKn) 0.471
+     R2 0.411 -> 0.426; albümin katsayısı +0.429, log CRP +0.114, hastane +0.109, sağlık orta/kötü +0.074/+0.086, kilo kaybı >=20 +0.005
+2017-2018 M0: n=3726 eğim +0.534 SH(JKn) 0.410  M1: n=3726 eğim +0.396 SH(JKn) 0.416  R: n=1266 eğim +0.244 SH(JKn) 0.847
+     R2 0.378 -> 0.401; albümin katsayısı +0.444, log CRP +0.131, hastane +0.167, sağlık orta/kötü +0.222/+0.377, kilo kaybı >=20 -0.114
+NHANES III M0: n=12267 eğim +0.743 SH(JKn) 0.188  M1: n=12267 eğim +0.795 SH(JKn) 0.188  R: n=5284 eğim +0.635 SH(JKn) 0.288
+     R2 0.410 -> 0.426; albümin katsayısı +0.362, log CRP +0.188, hastane +0.123, sağlık orta/kötü +0.166/+0.184, kilo kaybı >=20 -0.083
+BİRLEŞİK M0: +0.787 (+0.507 / +1.067)
+BİRLEŞİK M1: +0.767 (+0.485 / +1.048)
+BİRLEŞİK R: +0.551 (+0.089 / +1.014)

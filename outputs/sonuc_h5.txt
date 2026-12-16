@@ -1,0 +1,67 @@
+Örneklem adımları (3 döngü birlikte):
+  toplam                         29724
+  20+ yaş                        15589
+  gebe değil                     14965
+  muayene ağırlığı > 0           14181
+  ürik asit + C vit ölçülmüş     13184
+  düzeltmeler eksiksiz           11306
+  CRP ölçülmüş                   11293
+  bilirubin ölçülmüş             11304
+R0: grupların payı (ağırlıklı), C vitamini bölgelerine göre
+  < 0,4    sigara içen %51   yüksek CRP %46
+  0,4-1,2  sigara içen %25   yüksek CRP %36
+  > 1,2    sigara içen %16   yüksek CRP %28
+
+=== Birleşik 2003-2006 + 2017-2018  (n=11306) ===
+  [sigara] n=11306, düşük bölgede grup=1 n=900, grup=0 n=925
+    düşük bölge eğimi, grup=0   +1.178  (%95 GA +0.503 / +1.853, p=0.0010)
+    düşük bölge eğimi, grup=1   +0.530  (%95 GA -0.091 / +1.151, p=0.0927)
+    ETKİLEŞİM düşük bölge       -0.648  (%95 GA -1.589 / +0.293, p=0.1721)
+    etkileşim orta bölge        +0.130  (%95 GA -0.120 / +0.380, p=0.2997)
+    etkileşim yüksek bölge      -0.013  (%95 GA -0.264 / +0.239, p=0.9205)
+  [yüksek CRP] n=11293, düşük bölgede grup=1 n=881, grup=0 n=941
+    düşük bölge eğimi, grup=0   +0.731  (%95 GA +0.212 / +1.250, p=0.0068)
+    düşük bölge eğimi, grup=1   +1.008  (%95 GA +0.385 / +1.630, p=0.0021)
+    ETKİLEŞİM düşük bölge       +0.277  (%95 GA -0.386 / +0.939, p=0.4045)
+    etkileşim orta bölge        +0.066  (%95 GA -0.170 / +0.301, p=0.5769)
+    etkileşim yüksek bölge      +0.053  (%95 GA -0.154 / +0.260, p=0.6090)
+  [bilirubin, mg/dL] n=11304
+    düşük bölge   -0.009  (%95 GA -0.119 / +0.102, p=0.8738)
+    orta bölge    +0.053  (%95 GA +0.021 / +0.085, p=0.0018)
+    yüksek bölge  -0.003  (%95 GA -0.029 / +0.023, p=0.8194)
+
+=== 2017-2018  (n=3844) ===
+  [sigara] n=3844, düşük bölgede grup=1 n=324, grup=0 n=376
+    düşük bölge eğimi, grup=0   +0.655  (%95 GA -0.557 / +1.868, p=0.2671)
+    düşük bölge eğimi, grup=1   +0.616  (%95 GA -0.607 / +1.840, p=0.2997)
+    ETKİLEŞİM düşük bölge       -0.039  (%95 GA -1.866 / +1.788, p=0.9643)
+    etkileşim orta bölge        -0.112  (%95 GA -0.704 / +0.480, p=0.6925)
+    etkileşim yüksek bölge      +0.146  (%95 GA -0.466 / +0.757, p=0.6188)
+  [yüksek CRP] n=3832, düşük bölgede grup=1 n=326, grup=0 n=371
+    düşük bölge eğimi, grup=0   +0.480  (%95 GA -0.500 / +1.461, p=0.3131)
+    düşük bölge eğimi, grup=1   +0.739  (%95 GA -0.604 / +2.081, p=0.2591)
+    ETKİLEŞİM düşük bölge       +0.258  (%95 GA -1.087 / +1.604, p=0.6881)
+    etkileşim orta bölge        +0.032  (%95 GA -0.530 / +0.593, p=0.9057)
+    etkileşim yüksek bölge      -0.103  (%95 GA -0.559 / +0.353, p=0.6380)
+  [bilirubin, mg/dL] n=3844
+    düşük bölge   -0.067  (%95 GA -0.282 / +0.148, p=0.5177)
+    orta bölge    +0.024  (%95 GA -0.036 / +0.084, p=0.4051)
+    yüksek bölge  +0.008  (%95 GA -0.067 / +0.083, p=0.8183)
+
+=== 2003-2006  (n=7462) ===
+  [sigara] n=7462, düşük bölgede grup=1 n=576, grup=0 n=549
+    düşük bölge eğimi, grup=0   +1.468  (%95 GA +0.628 / +2.307, p=0.0012)
+    düşük bölge eğimi, grup=1   +0.528  (%95 GA -0.225 / +1.280, p=0.1625)
+    ETKİLEŞİM düşük bölge       -0.940  (%95 GA -2.066 / +0.186, p=0.0986)
+    etkileşim orta bölge        +0.288  (%95 GA +0.003 / +0.573, p=0.0474)
+    etkileşim yüksek bölge      -0.085  (%95 GA -0.364 / +0.193, p=0.5360)
+  [yüksek CRP] n=7461, düşük bölgede grup=1 n=555, grup=0 n=570
+    düşük bölge eğimi, grup=0   +0.905  (%95 GA +0.265 / +1.546, p=0.0072)
+    düşük bölge eğimi, grup=1   +1.145  (%95 GA +0.447 / +1.842, p=0.0022)
+    ETKİLEŞİM düşük bölge       +0.240  (%95 GA -0.527 / +1.006, p=0.5280)
+    etkileşim orta bölge        +0.113  (%95 GA -0.101 / +0.328, p=0.2882)
+    etkileşim yüksek bölge      +0.113  (%95 GA -0.114 / +0.339, p=0.3176)
+  [bilirubin, mg/dL] n=7460
+    düşük bölge   +0.016  (%95 GA -0.115 / +0.148, p=0.8025)
+    orta bölge    +0.070  (%95 GA +0.031 / +0.108, p=0.0009)
+    yüksek bölge  -0.011  (%95 GA -0.034 / +0.012, p=0.3343)

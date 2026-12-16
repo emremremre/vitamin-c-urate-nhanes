@@ -1,0 +1,70 @@
+Örneklem adımları (3 döngü birlikte):
+  toplam                         29724
+  20+ yaş                        15589
+  gebe değil                     14965
+  muayene ağırlığı > 0           14181
+  ürik asit + C vit ölçülmüş     13184
+  düzeltmeler eksiksiz           11306
+  güvenilir besin kaydı          11306
+
+=== Birleşik 2003-2006 + 2017-2018  (n=11306) ===
+Düşük bölge eğimi  M0 +0.865  (%95 GA +0.408 / +1.323, p=0.0004)
+Düşük bölge eğimi  M1 +0.878  (%95 GA +0.427 / +1.329, p=0.0003)
+  küçülme: %-1
+Yüksek bölge eğimi M0 -0.268  (%95 GA -0.357 / -0.179, p=0.0000)
+Yüksek bölge eğimi M1 -0.267  (%95 GA -0.356 / -0.177, p=0.0000)
+M1 meyve+suyu şekeri (10 g/gün)  +0.003  (%95 GA -0.011 / +0.017, p=0.6512)
+M1 diğer şeker (10 g/gün)        +0.005  (%95 GA -0.000 / +0.010, p=0.0709)
+M1 enerji (100 kcal)             -0.019  (%95 GA -0.025 / -0.013, p=0.0000)
+M1 protein (10 g)                +0.019  (%95 GA +0.008 / +0.030, p=0.0014)
+
+=== 2017-2018  (n=3844) ===
+Düşük bölge eğimi  M0 +0.602  (%95 GA -0.296 / +1.499, p=0.1736)
+Düşük bölge eğimi  M1 +0.656  (%95 GA -0.244 / +1.557, p=0.1412)
+  küçülme: %-9
+Yüksek bölge eğimi M0 -0.239  (%95 GA -0.391 / -0.088, p=0.0042)
+Yüksek bölge eğimi M1 -0.236  (%95 GA -0.383 / -0.089, p=0.0038)
+M1 meyve+suyu şekeri (10 g/gün)  +0.005  (%95 GA -0.026 / +0.037, p=0.7127)
+M1 diğer şeker (10 g/gün)        +0.004  (%95 GA -0.007 / +0.015, p=0.4400)
+M1 enerji (100 kcal)             -0.016  (%95 GA -0.029 / -0.003, p=0.0224)
+M1 protein (10 g)                +0.003  (%95 GA -0.021 / +0.026, p=0.8184)
+
+=== 2003-2006  (n=7462) ===
+Düşük bölge eğimi  M0 +1.029  (%95 GA +0.479 / +1.579, p=0.0006)
+Düşük bölge eğimi  M1 +1.042  (%95 GA +0.503 / +1.581, p=0.0004)
+  küçülme: %-1
+Yüksek bölge eğimi M0 -0.270  (%95 GA -0.384 / -0.156, p=0.0000)
+Yüksek bölge eğimi M1 -0.268  (%95 GA -0.387 / -0.150, p=0.0001)
+M1 meyve+suyu şekeri (10 g/gün)  +0.003  (%95 GA -0.013 / +0.019, p=0.6765)
+M1 diğer şeker (10 g/gün)        +0.006  (%95 GA -0.001 / +0.012, p=0.0716)
+M1 enerji (100 kcal)             -0.021  (%95 GA -0.028 / -0.014, p=0.0000)
+M1 protein (10 g)                +0.028  (%95 GA +0.016 / +0.041, p=0.0001)
+
+P1: düşük bölgede (n=1825) C vit 1 mg/dL artınca meyve+suyu şekeri (g/gün): +12.503  (%95 GA +2.436 / +22.571, p=0.0161)
+
+P0: takviye kullanımı bölgelere göre (birleşik)
+  < 0,4    takviye kullanan payı %26  (n=1825, kullanmayan n=1329)
+  0,4-1,2  takviye kullanan payı %54  (n=6533, kullanmayan n=3276)
+  > 1,2    takviye kullanan payı %79  (n=2942, kullanmayan n=732)
+
+P4 (takviye): yüksek bölge n=2942, kullanmayan n=732, tek PSU'lu tabaka 0
+  kullanmayanlarda eğim  +0.114  (%95 GA -0.098 / +0.327, p=0.2844)
+  kullananlarda eğim     -0.307  (%95 GA -0.422 / -0.192, p=0.0000)
+  etkileşim (fark)       -0.421  (%95 GA -0.677 / -0.165, p=0.0018)
+
+İkincil tanım, yalnız 2017-2018: takviyeden C vitamini > 0
+  < 0,4    takviye kullanan payı %12  (n=532, kullanmayan n=468)
+  0,4-1,2  takviye kullanan payı %45  (n=1754, kullanmayan n=1019)
+  > 1,2    takviye kullanan payı %80  (n=709, kullanmayan n=176)
+P4 (takviye_vc): yüksek bölge n=709, kullanmayan n=176, tek PSU'lu tabaka 0
+  kullanmayanlarda eğim  +0.312  (%95 GA -0.336 / +0.961, p=0.3213)
+  kullananlarda eğim     -0.455  (%95 GA -0.751 / -0.159, p=0.0051)
+  etkileşim (fark)       -0.767  (%95 GA -1.484 / -0.050, p=0.0377)
+  -> kullanmayan < 200: ön kayda göre YETERSİZ GÜÇ
+
+Keşif niteliğinde (karar dışı): meyve suyu ve bütün meyve şekeri ayrı, 10 g/gün
+  meyve suyu    +0.006  (%95 GA -0.009 / +0.021, p=0.4265)
+  bütün meyve   -0.001  (%95 GA -0.022 / +0.020, p=0.9240)
+  düşük bölge eğimi bu modelde +0.878  (%95 GA +0.427 / +1.330, p=0.0003)
+
+Özet: düşük bölge eğimi küçülmesi  birleşik %-1, 2017-18 %-9, 2003-06 %-1

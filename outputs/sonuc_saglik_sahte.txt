@@ -1,0 +1,6 @@
+A: C vitamininin etkisi yok, hastalık ürik asidi güçlü düşürüyor
+   ortalama M0 +0.175, M1 -0.021 (SS 0.158), R +0.108; kararlar {'AÇIKLANIYOR': 31, 'KISMEN': 9}
+B: gerçek düşük uç etkisi 0,70; hastalık etkisiz
+   ortalama M0 +0.689, M1 +0.689 (SS 0.127), R +0.643; kararlar {'KALIYOR': 40}
+C: ikisi birden
+   ortalama M0 +0.910, M1 +0.711 (SS 0.149), R +0.831; kararlar {'KALIYOR': 40}

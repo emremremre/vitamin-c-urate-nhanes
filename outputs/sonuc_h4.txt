@@ -1,0 +1,39 @@
+Örneklem adımları (3 döngü birlikte):
+  toplam                         29724
+  20+ yaş                        15589
+  gebe değil                     14965
+  muayene ağırlığı > 0           14181
+  ürik asit + C vit ölçülmüş     13184
+  düzeltmeler eksiksiz           11306
+  HbA1c ölçülmüş                 11284
+
+Q1: HbA1c ≥ 6,5 ve ≥ 8 olanların payı (ağırlıklı), C vitamini bölgelerine göre
+  < 0,4    ≥6,5: %9.4   ≥8: %3.8   (n=1822)
+  0,4-1,2  ≥6,5: %8.1   ≥8: %2.6   (n=6524)
+  > 1,2    ≥6,5: %5.3   ≥8: %1.6   (n=2938)
+
+=== Birleşik 2003-2006 + 2017-2018  (n=11284) ===
+Düşük bölge eğimi M0              +0.871  (%95 GA +0.413 / +1.330, p=0.0004)
+Düşük bölge eğimi M2a (+HbA1c)    +0.878  (%95 GA +0.411 / +1.345, p=0.0005)   küçülme %-1
+Düşük bölge eğimi M2b (HbA1c<6,5, n=10040) +0.886  (%95 GA +0.398 / +1.374, p=0.0007)   küçülme %-2
+Q2: M2a'da HbA1c > 8 bölgesinde eğim (1 puan başına) -0.035  (%95 GA -0.099 / +0.030, p=0.2862)
+    HbA1c 6,5-8 bölgesinde eğim                       -0.573  (%95 GA -0.708 / -0.439, p=0.0000)
+
+=== 2017-2018  (n=3840) ===
+Düşük bölge eğimi M0              +0.617  (%95 GA -0.284 / +1.518, p=0.1650)
+Düşük bölge eğimi M2a (+HbA1c)    +0.607  (%95 GA -0.313 / +1.527, p=0.1798)   küçülme %2
+Düşük bölge eğimi M2b (HbA1c<6,5, n=3272) +0.619  (%95 GA -0.408 / +1.647, p=0.2183)   küçülme %-0
+Q2: M2a'da HbA1c > 8 bölgesinde eğim (1 puan başına) -0.148  (%95 GA -0.298 / +0.002, p=0.0523)
+    HbA1c 6,5-8 bölgesinde eğim                       -0.320  (%95 GA -0.568 / -0.072, p=0.0148)
+
+=== 2003-2006  (n=7444) ===
+Düşük bölge eğimi M0              +1.030  (%95 GA +0.478 / +1.582, p=0.0006)
+Düşük bölge eğimi M2a (+HbA1c)    +1.042  (%95 GA +0.486 / +1.598, p=0.0006)   küçülme %-1
+Düşük bölge eğimi M2b (HbA1c<6,5, n=6768) +1.049  (%95 GA +0.502 / +1.596, p=0.0005)   küçülme %-2
+Q2: M2a'da HbA1c > 8 bölgesinde eğim (1 puan başına) +0.039  (%95 GA -0.029 / +0.107, p=0.2487)
+    HbA1c 6,5-8 bölgesinde eğim                       -0.771  (%95 GA -0.952 / -0.590, p=0.0000)
+
+Özet küçülme (M2a / M2b):
+  birlesik  %-1 / %-2
+  J         %2 / %-0
+  CD        %-1 / %-2

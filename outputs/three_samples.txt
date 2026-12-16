@@ -1,0 +1,6 @@
+below 0.4  2003-2006 +1.029 (SE 0.269)  2017-2018 +0.602 (SE 0.421)  NHANES III +0.743 (SE 0.186)
+           combined +0.808 (+0.526 to +1.090); heterogeneity Q 1.03, p = 0.5969
+0.4 to 1.2 2003-2006 -0.321 (SE 0.058)  2017-2018 +0.090 (SE 0.123)  NHANES III -0.224 (SE 0.065)
+           combined -0.237 (-0.317 to -0.157); heterogeneity Q 9.17, p = 0.0102
+above 1.2  2003-2006 -0.270 (SE 0.056)  2017-2018 -0.239 (SE 0.071)  NHANES III -0.010 (SE 0.071)
+           combined -0.190 (-0.263 to -0.117); heterogeneity Q 8.98, p = 0.0112

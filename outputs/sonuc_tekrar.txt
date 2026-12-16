@@ -1,0 +1,22 @@
+Örneklem adımları:
+  toplam                         20470
+  20+ yaş                        10020
+  gebe değil                     9451
+  muayene ağırlığı > 0           8971
+  ürik asit + C vit ölçülmüş     8359
+  düzeltmeler eksiksiz           7462
+Serbestlik derecesi: 30, tek PSU'lu tabaka: 0
+C vit dağılımı (ağırlıklı): <0,4 %15.9 (n=1125), 0,4-1,2 %56.0, >1,2 %28.1 (n=2044); ort. ürik asit 5.40 mg/dL
+
+Eğimler: C vitamini 1 mg/dL artınca ürik asit değişimi (mg/dL)
+  Genel (doğrusal)         -0.189  (%95 GA -0.239 / -0.140, p=0.0000)
+  Düşük bölge  (<0,4)      +1.029  (%95 GA +0.479 / +1.579, p=0.0006)
+  Orta bölge   (0,4-1,2)   -0.321  (%95 GA -0.440 / -0.202, p=0.0000)
+  Yüksek bölge (>1,2)      -0.270  (%95 GA -0.384 / -0.156, p=0.0000)
+Fark testleri
+  düşük - orta             +1.349  (%95 GA +0.758 / +1.941, p=0.0001)
+  düşük - yüksek           +1.299  (%95 GA +0.693 / +1.905, p=0.0001)
+  yüksek - orta            +0.050  (%95 GA -0.147 / +0.248, p=0.6065)
+Duyarlılık (eGFR>=60, n=6785)
+  Genel                    -0.199  (%95 GA -0.254 / -0.144, p=0.0000)
+  Düşük / orta / yüksek    +0.947 / -0.333 / -0.268
